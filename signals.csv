@@ -40,3 +40,5 @@ ts,market_id,question,venue,market_price,fair_prob,edge,resolved,outcome
 2026-12-03T04:25:28.516074+00:00,7494901,"Will Ethereum reach $2,000 in December?",PM_vs_KXETHMAXMON,0.195,0.2178,0.0947,,
 2026-12-04T05:24:35.878295+00:00,1144471,Will Satoshi move any Bitcoin in 2026?,PM_vs_KXBTCMAXMON,0.0365,0.0198,-0.4683,,
 2026-12-04T05:24:36.487782+00:00,7494896,"Will Ethereum reach $2,500 in December?",PM_vs_KXETHMAXMON,0.029,0.0396,0.3383,,
+2026-12-04T14:01:52.917138+00:00,2467356,"Will Ethereum reach $3,000 by December 31, 2026?",PM_vs_KXETHMAXMON,0.021,0.0198,-0.0759,,
+2026-12-04T14:01:52.917305+00:00,7494895,"Will Ethereum reach $3,000 in December?",PM_vs_KXETHMAXMON,0.0255,0.0198,-0.239,,
